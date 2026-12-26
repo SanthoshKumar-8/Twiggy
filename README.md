@@ -1,2 +1,3 @@
 # Twiggy
-Twiggy Genie — The Freedom to Feast. A food-ordering commerce API, authenticated MCP server, and web concierge with code-enforced diet, allergen, budget, and confirmation guardrails.
+Twiggy Genie · The Freedom to Feast.
+Order food naturally from any MCP-capable AI assistant or Genie's own chat — with live cart preview, streaming order updates, Hinglish, group orders, and strict safety guardrails built into code.
